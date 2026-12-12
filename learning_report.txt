@@ -1,0 +1,18 @@
+PYTHON LEARNING TRACKER REPORT
+===================================
+
+--- Member 1 ---
+Name: Abdul Rahman AL-HAMMAD
+Age: 20
+Field: CS
+Python confidence: 65
+Topics: functions, classes, modules, methods
+Evaluation: Good start, keep practicing!
+
+--- Member 2 ---
+Name: Abdul Aziz Gassan
+Age: 20
+Field: SE
+Python confidence: 80
+Topics: functions, modules, oop
+Evaluation: Great progress!
